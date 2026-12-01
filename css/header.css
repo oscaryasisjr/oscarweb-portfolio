@@ -1,0 +1,344 @@
+
+/* =====================================
+   GOOGLE FONTS
+===================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap');
+
+
+/* =====================================
+   GLOBAL RESET
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary-color: #8E1523;
+    --accent-color: #D4A373;
+    --text-color: #333333;
+    --footer-color: #54101A;
+}
+
+
+/* =====================================
+   NAVIGATION BAR
+===================================== */
+
+.homepage .navbar {
+    transform: translateY(28px);
+    margin-bottom: 100px;
+}
+
+.navbar {
+    width: 90%;
+
+    display: flex;
+    margin: 0 auto;
+    padding: 22px 25px;
+
+    align-items: center;
+    justify-content: space-between;
+
+    transform: translateY(28px);
+
+    position: relative;
+    z-index: 10;
+
+    background: rgba(255, 255, 255, 0.18);
+
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 15px;
+
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+
+    transition: 0.4s ease;
+}
+
+
+/* =====================================
+   TEXT LOGO
+===================================== */
+
+.navbar .logo {
+    color: var(--accent-color);
+
+    font-size: clamp(22px, 3vw, 34px);
+    font-weight: 800;
+
+    font-family: 'Poppins', sans-serif;
+
+    letter-spacing: 1.5px;
+
+    text-decoration: none;
+    text-transform: uppercase;
+
+    white-space: nowrap;
+
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+
+    transition: 0.4s ease;
+}
+
+.navbar .logo span {
+    color: var(--primary-color);
+    transition: 0.4s ease;
+}
+
+.navbar .logo:hover {
+    transform: scale(1.05);
+}
+
+
+/* =====================================
+   NAVIGATION LINKS
+===================================== */
+
+.navbar ul {
+    display: flex;
+
+    align-items: center;
+    flex-wrap: wrap;
+
+    gap: 8px;
+    margin: 0;
+}
+
+.navbar ul li {
+    list-style: none;
+    display: inline-block;
+}
+
+.navbar ul li a {
+    display: block;
+
+    font-family: 'Inter', sans-serif;
+
+    font-size: clamp(12px, 1.2vw, 15px);
+    font-weight: 600;
+
+    text-decoration: none;
+    color: var(--accent-color);
+
+    padding: 10px 15px;
+    border-radius: 8px;
+
+    transition: 0.3s ease;
+}
+
+.navbar ul li a:hover {
+    color: #FFFFFF;
+    background: var(--primary-color);
+
+    transform: translateY(-2px);
+}
+
+
+/* =====================================
+   HAMBURGER BUTTON
+===================================== */
+
+.navbar-toggle {
+    display: none;
+
+    width: 36px;
+    height: 36px;
+
+    padding: 7px;
+
+    border: 1px solid rgba(142, 21, 35, 0.2);
+    border-radius: 7px;
+
+    background: transparent;
+
+    cursor: pointer;
+
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    gap: 4px;
+}
+
+.navbar-toggle span {
+    display: block;
+
+    width: 19px;
+    height: 2px;
+
+    background: var(--primary-color);
+
+    border-radius: 5px;
+
+    transition: 0.3s ease;
+}
+
+
+/* HAMBURGER ANIMATION */
+
+.navbar.menu-open .navbar-toggle span:nth-child(1) {
+    transform: translateY(7px) rotate(45deg);
+}
+
+.navbar.menu-open .navbar-toggle span:nth-child(2) {
+    opacity: 0;
+}
+
+.navbar.menu-open .navbar-toggle span:nth-child(3) {
+    transform: translateY(-7px) rotate(-45deg);
+}
+
+
+/* =====================================
+   TABLET RESPONSIVE
+===================================== */
+
+@media (max-width: 900px) {
+
+    .navbar {
+        width: 90%;
+    }
+
+    .navbar ul {
+        margin-top: 0;
+    }
+
+    .navbar ul li {
+        padding: 8px;
+    }
+
+}
+
+
+/* =====================================
+   HAMBURGER MENU
+   680px BELOW
+===================================== */
+
+@media (max-width: 680px) {
+
+    .navbar {
+        width: 92%;
+
+        flex-direction: row;
+
+        justify-content: space-between;
+        align-items: center;
+
+        padding: 12px 18px;
+
+        gap: 10px;
+    }
+
+    .navbar .logo {
+        font-size: clamp(22px, 5vw, 28px);
+    }
+
+    /* SHOW HAMBURGER */
+
+    .navbar-toggle {
+        display: flex;
+        flex-shrink: 0;
+    }
+
+    /* HIDE DROPDOWN BY DEFAULT */
+
+    .navbar ul {
+        display: none;
+
+        position: absolute;
+
+        top: calc(100% + 10px);
+        right: 0;
+
+        width: min(240px, 100%);
+
+        flex-direction: column;
+        align-items: stretch;
+
+        gap: 5px;
+
+        margin: 0;
+        padding: 12px;
+
+        background: rgba(255, 255, 255, 0.96);
+
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+
+        border: 1px solid rgba(255, 255, 255, 0.3);
+        border-radius: 12px;
+
+        box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+    }
+
+    /* SHOW DROPDOWN WHEN OPEN */
+
+    .navbar.menu-open ul {
+        display: flex;
+    }
+
+    .navbar ul li {
+        display: block;
+        width: 100%;
+
+        padding: 0;
+    }
+
+    .navbar ul li a {
+        width: 100%;
+
+        padding: 12px 15px;
+
+        font-size: 13px;
+    }
+
+}
+
+
+/* =====================================
+   SMALL MOBILE
+   420px BELOW
+===================================== */
+
+@media (max-width: 420px) {
+
+    .navbar {
+        width: 94%;
+        padding: 10px 14px;
+    }
+
+    .navbar .logo {
+        font-size: clamp(21px, 6vw, 25px);
+    }
+
+}
+
+
+/* =====================================
+   EXTRA SMALL MOBILE
+   320px BELOW
+===================================== */
+
+@media (max-width: 320px) {
+
+    .navbar {
+        padding: 9px 12px;
+    }
+
+    .navbar .logo {
+        font-size: 20px;
+    }
+
+    .navbar-toggle {
+    width: 34px;
+    height: 34px;
+}
+
+}

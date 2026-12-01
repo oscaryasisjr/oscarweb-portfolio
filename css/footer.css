@@ -1,0 +1,171 @@
+
+/* =====================================
+   GOOGLE FONTS
+===================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap');
+
+
+/* =====================================
+   GLOBAL RESET
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary-color: #8E1523;
+    --accent-color: #D4A373;
+    --text-color: #333333;
+    --footer-color: #54101A;
+}
+
+/* =====================================
+   FOOTER
+===================================== */
+
+.footer {
+    width: 100%;
+    min-height: 55px;
+    padding: 10px 8%;
+
+    background-color: var(--footer-color);
+    color: #FFFFFF;
+
+    display: flex;
+    flex-direction: row;
+
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 20px;
+
+    font-family: 'Inter', sans-serif;
+
+    position: relative;
+    z-index: 2;
+}
+
+/* =====================================
+   SOCIAL MEDIA
+===================================== */
+
+.footer-socials {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    margin-right: auto;
+    gap: 15px;
+    flex-shrink: 0;
+}
+
+.footer-socials a {
+    width: 32px;
+    height: 32px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    border: 1px solid rgba(212, 163, 115, 0.5);
+    border-radius: 50%;
+
+    color: var(--accent-color);
+
+    font-size: 11px;
+    font-weight: 600;
+
+    text-decoration: none;
+
+    transition: 0.3s ease;
+}
+
+.footer-socials a:hover {
+    background-color: var(--accent-color);
+    color: var(--footer-color);
+    transform: translateY(-3px);
+}
+
+
+/* =====================================
+   COPYRIGHT
+===================================== */
+
+.footer-copyright {
+    margin-left: auto;
+    text-align: right;
+}
+
+.footer-copyright h5 {
+    font-size: clamp(10px, 1vw, 12px);
+    font-weight: 400;
+}
+
+/* =====================================
+   IONICONS
+===================================== */
+
+.footer-socials a ion-icon {
+    font-size: 18px;
+    display: block;
+}
+
+/* =====================================
+   RESPONSIVE
+===================================== */
+
+@media (max-width: 580px) {
+
+    .footer {
+        padding: 12px 5%;
+        gap: 10px;
+    }
+
+    .footer-socials {
+        gap: 8px;
+    }
+
+    .footer-socials a {
+        width: 28px;
+        height: 28px;
+        font-size: 10px;
+    }
+
+    .footer-copyright h5 {
+        font-size: 9px;
+    }
+
+}
+
+
+/* =====================================
+   IONICONS
+===================================== */
+
+.footer-socials a ion-icon {
+    font-size: 18px;
+    display: block;
+}
+
+
+/* =====================================
+   FOOTER ALIGNMENT
+===================================== */
+
+.footer {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-socials {
+    margin-right: auto;
+}
+
+.footer-copyright {
+    margin-left: auto;
+}
