@@ -7,14 +7,10 @@
     position: relative;
     z-index: 1;
     flex: 1;
-
     width: 100%;
     min-height: 100vh;
-
     padding: 70px 8%;
-
     background: transparent;
-
     font-family: 'Inter', sans-serif;
 }
 
@@ -41,12 +37,10 @@
 .skills-header p {
     max-width: 550px;
     margin: 12px auto 0;
-
     font-size: 14px;
     line-height: 1.7;
     color: #555555;
 }
-
 
 /* SKILLS OVERLAY */
 
@@ -62,15 +56,11 @@
 
 .skills-container {
     display: grid;
-
     grid-template-columns: repeat(3, 1fr);
-
     gap: 22px;
-
     max-width: 1100px;
     margin: auto;
 }
-
 
 /* =====================================
    SKILL CARDS
@@ -78,23 +68,17 @@
 
 .skill-card {
     background: #FAF8F6;
-
     padding: 28px 24px;
-
     border: 1px solid #E9E2DC;
     border-radius: 15px;
-
     transition: 0.35s ease;
 }
 
 .skill-card:hover {
     transform: translateY(-7px);
-
     border-color: var(--accent-color);
-
     box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
 }
-
 
 /* =====================================
    SKILL ICON / NUMBER
@@ -103,22 +87,16 @@
 .skill-icon {
     width: 42px;
     height: 42px;
-
     display: flex;
     justify-content: center;
     align-items: center;
-
     background: var(--primary-color);
     color: #FFFFFF;
-
     border-radius: 10px;
-
     font-size: 13px;
     font-weight: 700;
-
     margin-bottom: 20px;
 }
-
 
 /* =====================================
    SKILL TEXT
@@ -126,24 +104,18 @@
 
 .skill-card h3 {
     font-family: 'Poppins', sans-serif;
-
     font-size: 18px;
     font-weight: 600;
-
     color: var(--text-color);
-
     margin-bottom: 10px;
 }
 
 .skill-card p {
     font-size: 13px;
     line-height: 1.7;
-
     color: #555555;
-
     min-height: 44px;
 }
-
 
 /* =====================================
    SKILL LEVEL
@@ -151,15 +123,11 @@
 
 .skill-card span {
     display: inline-block;
-
     margin-top: 18px;
     padding: 6px 13px;
-
     background: rgba(212, 163, 115, 0.18);
     color: #79512F;
-
     border-radius: 20px;
-
     font-size: 11px;
     font-weight: 600;
 }
@@ -190,20 +158,16 @@
 ===================================== */
 
 @media (max-width: 900px) {
-
     .skills-container {
         grid-template-columns: repeat(2, 1fr);
     }
-
 }
-
 
 /* =====================================
    MOBILE RESPONSIVE
 ===================================== */
 
 @media (max-width: 580px) {
-
     .skills-section {
         padding: 50px 6%;
     }
@@ -224,5 +188,4 @@
     .skill-card p {
         min-height: auto;
     }
-
 }

@@ -1,28 +1,20 @@
-
-/* =====================================
-   GOOGLE FONTS
-===================================== */
-
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap');
 
 
-/* =====================================
-   GLOBAL RESET
-===================================== */
+@import "variables.css";
+
+
+@import "components/header.css";
+@import "components/skills.css";
+@import "components/about.css";
+@import "components/contact.css";
+@import "components/footer.css";
 
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
-
-:root {
-    --primary-color: #8E1523;
-    --accent-color: #D4A373;
-    --text-color: #333333;
-    --footer-color: #54101A;
-}
-
 
 /* =====================================
    MAIN PORTFOLIO
@@ -116,7 +108,7 @@
 
 .info {
     width: 55%;
-    margin-top: clamp(125px, 4vw, 165px);
+    margin-top: clamp(80px, 4vw, 100px);
     margin-left: 8%;
 
     position: relative;
@@ -198,7 +190,7 @@
     text-decoration: none;
     color: #FFFFFF;
 
-    background: var(--accent-color);
+    background: var(--primary-color);
 
     font-family: 'Inter', sans-serif;
 
@@ -215,7 +207,7 @@
 }
 
 .info a:hover {
-    background: var(--primary-color);
+    background: var(--accent-color);
     color: #FFFFFF;
 }
 
