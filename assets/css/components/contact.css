@@ -438,3 +438,148 @@
     }
 
 }
+
+/* ==============================
+   SUCCESS MODAL
+============================== */
+
+.success-modal {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 20px;
+
+    background: rgba(0, 0, 0, 0.65);
+    backdrop-filter: blur(6px);
+
+    opacity: 0;
+    visibility: hidden;
+
+    transition: 0.3s ease;
+}
+
+.success-modal.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+.success-modal-content {
+    width: 100%;
+    max-width: 420px;
+
+    padding: 40px 30px;
+
+    background: #ffffff;
+    border-radius: 20px;
+
+    text-align: center;
+
+    transform: translateY(20px) scale(0.95);
+    transition: 0.3s ease;
+}
+
+.success-modal.active .success-modal-content {
+    transform: translateY(0) scale(1);
+}
+
+.success-icon {
+    width: 75px;
+    height: 75px;
+
+    margin: 0 auto 20px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #dcfce7;
+    border-radius: 50%;
+}
+
+.success-icon ion-icon {
+    font-size: 45px;
+    color: #16a34a;
+}
+
+.success-modal-content h2 {
+    margin-bottom: 12px;
+
+    color: #333;
+    font-size: 26px;
+}
+
+.success-modal-content p {
+    margin-bottom: 25px;
+
+    color: #666;
+    line-height: 1.7;
+}
+
+.success-modal-content button {
+    padding: 13px 28px;
+
+    border: none;
+    border-radius: 30px;
+
+    background: #16a34a;
+    color: #fff;
+
+    font-weight: 600;
+    cursor: pointer;
+
+    transition: 0.3s ease;
+}
+
+.success-modal-content button:hover {
+    background: #15803d;
+    transform: translateY(-2px);
+}
+
+/* ==============================
+   SMALL MOBILE SUCCESS MODAL
+============================== */
+
+@media (max-width: 320px) {
+
+    .success-modal {
+        padding: 15px;
+    }
+
+    .success-modal-content {
+        max-width: 280px;
+        padding: 25px 18px;
+        border-radius: 16px;
+    }
+
+    .success-icon {
+        width: 58px;
+        height: 58px;
+        margin-bottom: 15px;
+    }
+
+    .success-icon ion-icon {
+        font-size: 34px;
+    }
+
+    .success-modal-content h2 {
+        font-size: 21px;
+        margin-bottom: 9px;
+    }
+
+    .success-modal-content p {
+        font-size: 13px;
+        line-height: 1.5;
+        margin-bottom: 18px;
+    }
+
+    .success-modal-content button {
+        padding: 10px 22px;
+        font-size: 12px;
+    }
+
+}

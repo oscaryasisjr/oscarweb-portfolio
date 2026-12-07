@@ -10,7 +10,7 @@
     position: relative;
     overflow: hidden;
     text-align: center;
-    background: linear-gradient(135deg, #5B2037, #842F4D);
+    background: var(--primary-color);
     border-radius: 20px;
     box-shadow: 0 15px 35px rgba(91, 32, 55, 0.18);
 }

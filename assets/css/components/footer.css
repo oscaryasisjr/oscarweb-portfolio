@@ -6,7 +6,7 @@
 .footer {
     width: 100%;
     padding: 65px 8% 20px;
-    background: linear-gradient(135deg, #321522, #542337);
+    background: var(--footer-color);
     color: #FFFFFF;
     font-family: 'Inter', sans-serif;
     position: relative;
