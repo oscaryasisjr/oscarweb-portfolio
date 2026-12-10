@@ -1,73 +1,71 @@
 
 /* =====================================
-   NAVIGATION BAR
+   OYJ WEB - PREMIUM NAVIGATION
+   BURGUNDY & GOLD THEME
 ===================================== */
 
-.homepage .navbar {
-    transform: translateY(28px);
-    margin-bottom: 100px;
-}
-
 .navbar {
-    width: 90%;
+    width: 100%;
+    min-height: 78px;
+
     display: flex;
-    margin: 0 auto;
-    padding: 22px 25px;
     align-items: center;
     justify-content: space-between;
 
-    transform: translateY(28px);
+    margin: 0;
+    padding: 14px 7%;
 
-    position: relative;
-    z-index: 10;
+    position: sticky;
+    top: 0;
+    left: 0;
+    z-index: 1000;
 
-    background: rgba(255, 255, 255, 0.82);
+    background: #650d2ae5;
 
-    backdrop-filter: blur(15px);
-    -webkit-backdrop-filter: blur(15px);
+    border: none;
+    border-radius: 0;
 
-    border: 1px solid rgba(255, 255, 255, 0.5);
-    border-radius: 20px;
+    box-shadow: 0 5px 25px rgba(35, 5, 15, 0.16);
 
-    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
-
-    transition: 0.4s ease;
+    transition: background 0.3s ease, box-shadow 0.3s ease;
 }
 
 
 /* =====================================
-   IMAGE LOGO + WEB TEXT
+   LOGO
 ===================================== */
 
 .navbar .logo {
     display: flex;
     align-items: center;
-    gap: 8px;
+    gap: 9px;
 
     text-decoration: none;
     white-space: nowrap;
 
-    transition: 0.4s ease;
+    transition: transform 0.3s ease;
 }
 
 .navbar .logo img {
-    height: 32px;
     width: auto;
-    object-fit: contain;
+    height: 35px;
+
     display: block;
+    object-fit: contain;
 }
 
 .navbar .logo span {
-    color: var(--primary-color);
-    font-size: 32px;
-    font-weight: 800;
+    color: #D4A373;
+
     font-family: 'Poppins', sans-serif;
+    font-size: 30px;
+    font-weight: 800;
     letter-spacing: 1px;
     line-height: 1;
 }
 
 .navbar .logo:hover {
-    transform: scale(1.05);
+    transform: translateY(-2px);
 }
 
 
@@ -78,83 +76,96 @@
 .navbar ul {
     display: flex;
     align-items: center;
-    flex-wrap: wrap;
-    gap: 8px;
+    gap: 10px;
+
     margin: 0;
     padding: 0;
 }
 
 .navbar ul li {
-    list-style: none;
     display: inline-block;
+    list-style: none;
 }
 
 .navbar ul li a {
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 8px;
+
+    padding: 10px 17px;
+
+    color: #FFFFFF;
+    background: transparent;
 
     font-family: 'Inter', sans-serif;
-    font-size: clamp(12px, 1.2vw, 15px);
+    font-size: 13px;
     font-weight: 600;
+    letter-spacing: 0.4px;
 
     text-decoration: none;
-    color: var(--primary-color);
-
-    padding: 4px 15px;
-    border-radius: 30px;
+    border-radius: 6px;
 
     transition: all 0.3s ease;
 }
 
-.navbar ul li a:hover .nav-icon {
-    transform: translateY(-2px);
-}
-
-/* NAVIGATION ICONS */
+/* HIDE NAVIGATION ICONS */
 
 .nav-icon {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-
-    min-width: 20px;
-    width: 18px;
-    height: 18px;
-    font-size: 19px;
-    font-weight: 700;
-    color: inherit;
-
-    flex-shrink: 0;
-    stroke: currentColor;
-
-    transition: transform 0.3s ease;
+    display: none;
 }
 
-/* CODE ICON */
 
-.code-icon {
-    font-size: 17px;
-    letter-spacing: -1px;
-}
+/* =====================================
+   ACTIVE LINK
+===================================== */
 
-/* Default active HOME */
 .navbar ul li a.active {
-    background: var(--primary-color);
-    color: var(--accent-color);
+    color: #D4A373;
+    background: rgba(212, 163, 115, 0.12);
 }
 
-/* Hover effect */
+
+/* ACTIVE LINK HOVER BEHAVIOR */
+
 .navbar ul:hover li a.active:not(:hover) {
+    color: #FFFFFF;
     background: transparent;
-    color: var(--primary-color);
 }
+
+
+/* =====================================
+   GENERAL HOVER
+===================================== */
 
 .navbar ul li a:hover {
-    background: var(--primary-color);
-    color: var(--accent-color);
+    color: #D4A373;
+    background: rgba(255, 255, 255, 0.08);
 }
+
+
+/* =====================================
+   CONTACT BUTTON
+===================================== */
+
+.navbar ul li:last-child a {
+    margin-left: 8px;
+    padding: 11px 23px;
+
+    color: #650D2B;
+    background: #D4A373;
+
+    font-weight: 700;
+    border: 1px solid #D4A373;
+
+    transition: all 0.3s ease;
+}
+
+.navbar ul li:last-child a:hover {
+    color: #D4A373;
+    background: transparent;
+    border-color: #D4A373;
+}
+
 
 /* =====================================
    HAMBURGER BUTTON
@@ -163,12 +174,12 @@
 .navbar-toggle {
     display: none;
 
-    width: 36px;
-    height: 36px;
+    width: 39px;
+    height: 39px;
 
-    padding: 7px;
+    padding: 8px;
 
-    border: 1px solid rgba(142, 21, 35, 0.2);
+    border: 1px solid rgba(212, 163, 115, 0.5);
     border-radius: 7px;
 
     background: transparent;
@@ -177,15 +188,16 @@
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    gap: 4px;
+    gap: 5px;
 }
 
 .navbar-toggle span {
     display: block;
-    width: 19px;
+
+    width: 20px;
     height: 2px;
 
-    background: #650D2B;
+    background: #D4A373;
     border-radius: 5px;
 
     transition: 0.3s ease;
@@ -214,46 +226,47 @@
 @media (max-width: 900px) {
 
     .navbar {
-        width: 90%;
+        padding: 14px 5%;
     }
 
     .navbar ul {
-        margin-top: 0;
+        gap: 4px;
     }
 
-    .navbar ul li {
-        padding: 4px;
+    .navbar ul li a {
+        padding: 9px 12px;
+        font-size: 12px;
+    }
+
+    .navbar ul li:last-child a {
+        padding: 10px 17px;
     }
 
 }
 
 
 /* =====================================
-   HAMBURGER MENU
+   MOBILE NAVIGATION
    680px BELOW
 ===================================== */
 
 @media (max-width: 680px) {
 
     .navbar {
-        width: 92%;
+        width: 100%;
+        min-height: 68px;
 
-        flex-direction: row;
-        justify-content: space-between;
-        align-items: center;
-
-        padding: 12px 18px;
-        gap: 10px;
+        padding: 12px 5%;
     }
 
     /* LOGO */
 
     .navbar .logo img {
-        height: 29px;
+        height: 31px;
     }
 
     .navbar .logo span {
-        font-size: 29px;
+        font-size: 27px;
     }
 
     /* SHOW HAMBURGER */
@@ -263,16 +276,16 @@
         flex-shrink: 0;
     }
 
-    /* HIDE DROPDOWN BY DEFAULT */
+    /* MOBILE DROPDOWN */
 
     .navbar ul {
         display: none;
 
         position: absolute;
-        top: calc(100% + 10px);
-        right: 0;
+        top: 100%;
+        right: 5%;
 
-        width: min(240px, 100%);
+        width: min(270px, 90vw);
 
         flex-direction: column;
         align-items: stretch;
@@ -280,20 +293,17 @@
         gap: 5px;
 
         margin: 0;
-        padding: 12px;
+        padding: 14px;
 
-        background: rgba(255, 255, 255, 0.96);
+        background: #650D2B;
 
-        backdrop-filter: blur(15px);
-        -webkit-backdrop-filter: blur(15px);
+        border: 1px solid rgba(212, 163, 115, 0.3);
+        border-radius: 0 0 12px 12px;
 
-        border: 1px solid rgba(255, 255, 255, 0.5);
-        border-radius: 15px;
-
-        box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+        box-shadow: 0 12px 30px rgba(0, 0, 0, 0.2);
     }
 
-    /* SHOW DROPDOWN WHEN OPEN */
+    /* OPEN MENU */
 
     .navbar.menu-open ul {
         display: flex;
@@ -302,15 +312,33 @@
     .navbar ul li {
         display: block;
         width: 100%;
-        padding: 0;
     }
 
     .navbar ul li a {
         width: 100%;
         justify-content: flex-start;
 
-        padding: 12px 15px;
+        padding: 13px 15px;
+
         font-size: 13px;
+        border-radius: 6px;
+    }
+
+    /* MOBILE CONTACT BUTTON */
+
+    .navbar ul li:last-child a {
+        justify-content: center;
+
+        margin: 7px 0 0;
+        padding: 13px;
+
+        color: #650D2B;
+        background: #D4A373;
+    }
+
+    .navbar ul li:last-child a:hover {
+        color: #D4A373;
+        background: transparent;
     }
 
 }
@@ -324,16 +352,21 @@
 @media (max-width: 420px) {
 
     .navbar {
-        width: 94%;
-        padding: 10px 14px;
+        min-height: 64px;
+        padding: 10px 5%;
     }
 
     .navbar .logo img {
-        height: 27px;
+        height: 28px;
     }
 
     .navbar .logo span {
-        font-size: 27px;
+        font-size: 25px;
+    }
+
+    .navbar-toggle {
+        width: 36px;
+        height: 36px;
     }
 
 }
@@ -347,7 +380,7 @@
 @media (max-width: 320px) {
 
     .navbar {
-        padding: 9px 12px;
+        padding: 9px 4%;
     }
 
     .navbar .logo img {
@@ -355,7 +388,7 @@
     }
 
     .navbar .logo span {
-        font-size: 25px;
+        font-size: 23px;
     }
 
     .navbar-toggle {

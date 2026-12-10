@@ -1,6 +1,6 @@
-
 /* =====================================
    WEBSITE TYPES SECTION
+   PREMIUM BURGUNDY & GOLD DESIGN
 ===================================== */
 
 .website-types {
@@ -9,108 +9,148 @@
     margin: 110px auto 80px;
     padding: 55px 45px;
 
-    background: rgba(255, 255, 255, 0.78);
-    border: 1px solid rgba(120, 45, 72, 0.12);
-    border-radius: 22px;
-    box-shadow: 0 15px 40px rgba(91, 32, 55, 0.07);
+    background: rgba(255, 255, 255, 0.92);
+    border: 1px solid rgba(101, 13, 43, 0.10);
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(35, 5, 15, 0.07);
     backdrop-filter: blur(12px);
 }
 
-/* HEADING */
+/* =====================================
+   SECTION HEADING
+===================================== */
 
 .website-types h3 {
-    text-align: center;
-    color: var(--primary-color);
+    margin-bottom: 40px;
+    color: #650D2B;
     font-family: 'Poppins', sans-serif;
     font-size: clamp(23px, 3vw, 32px);
-    font-weight: 800;
-    margin-bottom: 45px;
+    font-weight: 700;
+    line-height: 1.3;
+    text-align: center;
 }
 
-/* CATEGORY GRID */
+/* =====================================
+   CATEGORY GRID
+===================================== */
 
 .website-types ul {
     display: grid;
     grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: 16px;
-    list-style: none;
-    padding: 0;
+    gap: 15px;
     margin: 0;
+    padding: 0;
+    list-style: none;
 }
 
-/* CATEGORY CARD */
+/* =====================================
+   CATEGORY CARD
+===================================== */
 
 .website-types li {
     display: flex;
     align-items: center;
-    gap: 11px;
-    min-height: 65px;
-    padding: 13px 14px;
+    gap: 12px;
+    min-width: 0;
+    min-height: 66px;
+    padding: 14px 15px;
 
-    background: #fff;
-    border: 1px solid rgba(120, 45, 72, 0.10);
-    border-radius: 12px;
+    background: #FFFFFF;
+    border: 1px solid rgba(101, 13, 43, 0.09);
+    border-radius: 11px;
 
-    color: #782D48;
+    color: #333333;
     font-family: 'Inter', sans-serif;
-    font-size: 15px;
+    font-size: 14px;
     font-weight: 600;
-    line-height: 1.4;
+    line-height: 1.45;
 
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.025);
-    transition: all 0.3s ease;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.025);
+
+    transition:
+        transform 0.3s ease,
+        background 0.3s ease,
+        border-color 0.3s ease,
+        box-shadow 0.3s ease,
+        color 0.3s ease;
 }
 
-/* CHECK ICON */
+/* =====================================
+   SQUARE CHECK BOX
+===================================== */
 
 .website-types .check {
+    display: flex;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+
     width: 25px;
     height: 25px;
     min-width: 25px;
 
-    display: flex;
-    align-items: center;
-    justify-content: center;
+    background: #650D2B;
+    color: var(--accent-color);
+    border: 1px solid #650D2B;
+    border-radius: 4px;
 
-    background: var(--primary-color);
-    color: #D9B56D;
-    border-radius: 50%;
-
-    font-size: 13px;
+    font-size: 14px;
     font-weight: 800;
-    transition: all 0.3s ease;
+    line-height: 1;
+
+    transition:
+        background 0.3s ease,
+        border-color 0.3s ease,
+        transform 0.3s ease;
 }
 
-/* HOVER EFFECT */
+/* =====================================
+   HOVER EFFECT
+===================================== */
 
 .website-types li:hover {
-    transform: translateY(-5px);
-    background: var(--primary-color);
-    border-color: #782D48;
-    color: #fff;
-    box-shadow: 0 10px 22px rgba(120, 45, 72, 0.16);
+    transform: translateY(-4px);
+    background: #650D2B;
+    border-color: #650D2B;
+    color: #FFFFFF;
+    box-shadow: 0 10px 22px rgba(101, 13, 43, 0.14);
 }
 
 .website-types li:hover .check {
-    background: #D9B56D;
-    color: #782D48;
+    background: #D4A373;
+    border-color: #D4A373;
+    color: #FFFFFF;
+    transform: scale(1.05);
 }
 
-/* TABLET */
+/* =====================================
+   TABLET RESPONSIVE
+   900px BELOW
+===================================== */
 
 @media (max-width: 900px) {
+
     .website-types {
         padding: 40px 30px;
     }
 
     .website-types ul {
         grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 14px;
+    }
+
+    .website-types li {
+        font-size: 14px;
     }
 }
 
-/* MOBILE */
+/* =====================================
+   MOBILE RESPONSIVE
+   580px BELOW
+===================================== */
 
 @media (max-width: 580px) {
+
     .website-types {
         width: 92%;
         margin: 65px auto 45px;
@@ -119,8 +159,8 @@
     }
 
     .website-types h3 {
-        font-size: 21px;
         margin-bottom: 28px;
+        font-size: 21px;
     }
 
     .website-types ul {
@@ -133,6 +173,7 @@
         padding: 10px 8px;
         gap: 7px;
         font-size: 11px;
+        line-height: 1.4;
     }
 
     .website-types .check {
@@ -140,12 +181,12 @@
         height: 21px;
         min-width: 21px;
         font-size: 11px;
+        border-radius: 4px;
     }
 }
 
-
 /* =====================================
-   EXTRA SMALL MOBILE FIX
+   SMALL MOBILE
    420px BELOW
 ===================================== */
 
@@ -153,14 +194,15 @@
 
     .website-types {
         width: 94%;
+        margin: 55px auto 40px;
         padding: 28px 14px;
         overflow: hidden;
     }
 
     .website-types h3 {
+        margin-bottom: 22px;
         font-size: clamp(17px, 5vw, 21px);
         line-height: 1.35;
-        margin-bottom: 22px;
         overflow-wrap: anywhere;
     }
 
@@ -183,7 +225,11 @@
     }
 
     .website-types .check {
+        width: 25px;
+        height: 25px;
+        min-width: 25px;
         flex-shrink: 0;
+        border-radius: 4px;
     }
 }
 
@@ -196,8 +242,8 @@
 
     .website-types {
         width: 96%;
-        padding: 24px 10px;
         margin: 45px auto 35px;
+        padding: 24px 10px;
     }
 
     .website-types h3 {
@@ -205,15 +251,33 @@
     }
 
     .website-types li {
+        min-height: 48px;
         padding: 9px 8px;
         gap: 8px;
         font-size: 12px;
     }
 
     .website-types .check {
-        width: 19px;
-        height: 19px;
-        min-width: 19px;
-        font-size: 10px;
+        width: 22px;
+        height: 22px;
+        min-width: 22px;
+        font-size: 11px;
+        border-radius: 4px;
+    }
+}
+
+/* =====================================
+   REDUCED MOTION ACCESSIBILITY
+===================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .website-types li,
+    .website-types .check {
+        transition: none;
+    }
+
+    .website-types li:hover {
+        transform: none;
     }
 }

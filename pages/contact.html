@@ -43,42 +43,48 @@
 
 <body>
 
-    <div class="main">
+    <!-- =====================================
+         NAVIGATION BAR
+    ====================================== -->
 
-        <!-- NAVIGATION BAR -->
-<div class="navbar">
+    <div class="navbar">
 
-    <a href="/index.html" class="logo">
-        <img src="/assets/images/brand.png" alt="OYJ">
-        <span>WEB</span>
-    </a>
+        <a href="/index.html" class="logo">
+            <img src="/assets/images/brand.png" alt="OYJ">
+            <span>WEB</span>
+        </a>
 
-    <!-- HAMBURGER BUTTON -->
-    <button class="navbar-toggle"
+        <!-- HAMBURGER BUTTON -->
+        <button class="navbar-toggle"
             type="button"
             aria-label="Toggle navigation"
-            aria-expanded="false">
+            aria-expanded="false"
+            aria-controls="main-navigation">
 
-        <span></span>
-        <span></span>
-        <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
 
-    </button>
+        </button>
 
-    <!-- NAVIGATION LINKS -->
-    <ul>
-        <li><a href="../index.html">HOME</a></li>
-        <li><a href="../pages/skills.html">SKILLS</a></li>
-        <li><a href="../pages/about.html">ABOUT</a></li>
-        <li><a href="contact.html" class="active">CONTACT</a></li>
-    </ul>
+        <!-- NAVIGATION LINKS -->
+        <ul id="main-navigation">
+            <li><a href="../index.html">HOME</a></li>
+            <li><a href="../pages/skills.html">SKILLS</a></li>
+            <li><a href="../pages/about.html">ABOUT</a></li>
+            <li><a href="contact.html" class="active">CONTACT</a></li>
+        </ul>
 
-</div>
+    </div>
 
-        <!-- ==============================
-             BACKGROUND IMAGE
-        =============================== -->
 
+    <!-- =====================================
+         MAIN CONTENT
+    ====================================== -->
+
+    <div class="main">
+
+        <!-- BACKGROUND IMAGE -->
         <div class="background">
             <img src="../assets/images/bg.jpg" alt="Portfolio background">
         </div>
@@ -109,7 +115,6 @@
 
             <!-- CONTACT CONTENT -->
             <div class="contact-container">
-
 
                 <!-- LEFT SIDE -->
                 <div class="contact-info">
@@ -153,6 +158,7 @@
                         </div>
 
                     </div>
+
 
                     <!-- EMAIL -->
                     <div class="contact-item">
@@ -214,7 +220,6 @@
                 </div>
 
 
-
                 <!-- RIGHT SIDE -->
                 <div class="contact-form-container">
 
@@ -224,10 +229,9 @@
                         Fill out the form below and tell me about your project.
                     </p>
 
-
                     <form class="contact-form"
-                          action="https://formspree.io/f/xbgylrdy"
-                          method="POST">
+                        action="https://formspree.io/f/xbgylrdy"
+                        method="POST">
 
                         <div class="form-group">
 
@@ -304,150 +308,186 @@
 
     </div>
 
-    <!-- SUCCESS MODAL -->
-<div class="success-modal" id="successModal">
 
-    <div class="success-modal-content">
+    <!-- =====================================
+         SUCCESS MODAL
+    ====================================== -->
 
-        <div class="success-icon">
-            <ion-icon name="checkmark"></ion-icon>
+    <div class="success-modal" id="successModal">
+
+        <div class="success-modal-content">
+
+            <div class="success-icon">
+                <ion-icon name="checkmark"></ion-icon>
+            </div>
+
+            <h2>Message Sent!</h2>
+
+            <p>
+                Thank you for reaching out.
+                Your message has been successfully sent.
+                I'll get back to you soon!
+            </p>
+
+            <button type="button" id="closeSuccessModal">
+                Okay, Got It
+            </button>
+
         </div>
-
-        <h2>Message Sent!</h2>
-
-        <p>
-            Thank you for reaching out.
-            Your message has been successfully sent.
-            I'll get back to you soon!
-        </p>
-
-        <button type="button" id="closeSuccessModal">
-            Okay, Got It
-        </button>
 
     </div>
 
-</div>
 
-    <!-- CALL TO ACTION -->
-        <section class="cta-section reveal">
+    <!-- =====================================
+         CALL TO ACTION
+    ====================================== -->
 
-            <div class="cta-content">
-                <span class="cta-label">HAVE A PROJECT IN MIND?</span>
+    <section class="cta-section reveal">
 
-                <h2>LET'S BUILD SOMETHING<br>
-                    <span>GREAT TOGETHER.</span>
-                </h2>
+        <div class="cta-content">
+
+            <span class="cta-label">HAVE A PROJECT IN MIND?</span>
+
+            <h2>
+                LET'S BUILD SOMETHING<br>
+                <span>GREAT TOGETHER.</span>
+            </h2>
+
+            <p>
+                Have an idea for your website?
+                Let's turn your vision into a modern digital experience.
+            </p>
+
+            <a href="/pages/contact.html" class="cta-button">
+                LET'S TALK <span>↗</span>
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================
+         FOOTER
+    ====================================== -->
+
+    <footer class="footer">
+
+        <div class="footer-main">
+
+            <!-- BRAND -->
+            <div class="footer-brand">
+
+                <h2>OYJ <span>WEB</span></h2>
+
+                <h3>Turning Ideas Into Digital Experiences.</h3>
 
                 <p>
-                    Have an idea for your website?
-                    Let's turn your vision into a modern digital experience.
+                    I create modern, responsive, and user-friendly
+                    websites that help businesses and individuals
+                    build a strong online presence.
                 </p>
 
-                <a href="/pages/contact.html" class="cta-button">
-                    LET'S TALK <span>↗</span>
-                </a>
-            </div>
+                <div class="footer-socials">
 
-        </section>
+                    <a href="https://www.facebook.com/profile.php?id=61597111976648"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="social-icon"
+                       aria-label="Facebook">
 
-<!-- FOOTER -->
-<footer class="footer">
+                        <ion-icon name="logo-facebook"></ion-icon>
 
-    <div class="footer-main">
+                    </a>
 
-        <!-- BRAND -->
-        <div class="footer-brand">
-            <h2>OYJ <span>WEB</span></h2>
+                    <a href="https://github.com/oscaryasisjr"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="social-icon"
+                       aria-label="GitHub">
 
-            <h3>Turning Ideas Into Digital Experiences.</h3>
+                        <ion-icon name="logo-github"></ion-icon>
 
-            <p>
-                I create modern, responsive, and user-friendly
-                websites that help businesses and individuals
-                build a strong online presence.
-            </p>
+                    </a>
 
-            <div class="footer-socials">
-
-                <a href="https://www.facebook.com/profile.php?id=61597111976648"
-                   target="_blank"
-                   rel="noopener noreferrer"
-                   class="social-icon"
-                   aria-label="Facebook">
-                    <ion-icon name="logo-facebook"></ion-icon>
-                </a>
-
-                <a href="https://github.com/oscaryasisjr"
-                   target="_blank"
-                   rel="noopener noreferrer"
-                   class="social-icon"
-                   aria-label="GitHub">
-                    <ion-icon name="logo-github"></ion-icon>
-                </a>
+                </div>
 
             </div>
+
+
+            <!-- QUICK LINKS -->
+            <div class="footer-column">
+
+                <h3>QUICK LINKS</h3>
+
+                <ul>
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="/pages/skills.html">Skills</a></li>
+                    <li><a href="/pages/about.html">About</a></li>
+                    <li><a href="/pages/contact.html">Contact</a></li>
+                </ul>
+
+            </div>
+
+
+            <!-- SERVICES -->
+            <div class="footer-column">
+
+                <h3>WHAT I DO</h3>
+
+                <ul>
+                    <li>Website Design</li>
+                    <li>Front-End Development</li>
+                    <li>Responsive Web Design</li>
+                    <li>Website Maintenance</li>
+                </ul>
+
+            </div>
+
+
+            <!-- CONTACT -->
+            <div class="footer-column footer-contact">
+
+                <h3>GET IN TOUCH</h3>
+
+                <p>
+                    <ion-icon name="location-outline"></ion-icon>
+                    Danao City, Cebu, Philippines
+                </p>
+
+                <a href="/pages/contact.html" class="footer-contact-link">
+                    Let's work together
+                    <ion-icon name="arrow-forward-outline"></ion-icon>
+                </a>
+
+            </div>
+
         </div>
 
-        <!-- QUICK LINKS -->
-        <div class="footer-column">
-            <h3>QUICK LINKS</h3>
 
-            <ul>
-                <li><a href="../index.html">Home</a></li>
-                <li><a href="/pages/skills.html">Skills</a></li>
-                <li><a href="/pages/about.html">About</a></li>
-                <li><a href="/pages/contact.html">Contact</a></li>
-            </ul>
-        </div>
+        <!-- BOTTOM FOOTER -->
+        <div class="footer-bottom">
 
-        <!-- SERVICES -->
-        <div class="footer-column">
-            <h3>WHAT I DO</h3>
-
-            <ul>
-                <li>Website Design</li>
-                <li>Front-End Development</li>
-                <li>Responsive Web Design</li>
-                <li>Website Maintenance</li>
-            </ul>
-        </div>
-
-        <!-- CONTACT -->
-        <div class="footer-column footer-contact">
-            <h3>GET IN TOUCH</h3>
+            <p>© 2026 OYJ WEB. All Rights Reserved.</p>
 
             <p>
-                <ion-icon name="location-outline"></ion-icon>
-                Danao City, Cebu, Philippines
+                Designed & Developed by
+                <span>Oscar Yasis Jr.</span>
             </p>
 
-            <a href="/pages/contact.html" class="footer-contact-link">
-                Let's work together
-                <ion-icon name="arrow-forward-outline"></ion-icon>
-            </a>
         </div>
 
-    </div>
-
-    <!-- BOTTOM FOOTER -->
-    <div class="footer-bottom">
-
-        <p>© 2026 OYJ WEB. All Rights Reserved.</p>
-
-        <p>Designed & Developed by <span>Oscar Yasis Jr.</span></p>
-
-    </div>
-
-</footer>
+    </footer>
 
 
-    <!-- IONICONS -->
+    <!-- =====================================
+         SCRIPTS
+    ====================================== -->
+
     <script src="https://unpkg.com/ionicons@5.4.0/dist/ionicons.js"></script>
     <script src="/assets/js/header.js"></script>
     <script src="../assets/js/contact.js"></script>
     <script src="../assets/js/scroll-reveal.js"></script>
 
 </body>
-
 </html>

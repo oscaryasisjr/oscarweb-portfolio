@@ -1,4 +1,13 @@
 
+/* =====================================
+   OYJ WEB - HOMEPAGE STYLES
+   CLEAN & ORGANIZED VERSION
+===================================== */
+
+/* =====================================
+   FONTS & IMPORTS
+===================================== */
+
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap');
 
 @import "variables.css";
@@ -12,26 +21,42 @@
 @import "components/cta.css";
 @import "components/footer.css";
 
+
+/* =====================================
+   GLOBAL RESET & VARIABLES
+===================================== */
+
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
+:root {
+    --home-burgundy: #650D2B;
+    --home-gold: #D4A373;
+    --home-white: #FFFFFF;
+    --home-light: #F8F6F4;
+    --home-dark: #252525;
+    --home-muted: #666666;
+}
+
+
 /* =====================================
-   MAIN PORTFOLIO
+   MAIN HOMEPAGE
 ===================================== */
 
 .main {
+    position: relative;
+    isolation: isolate;
+    display: flex;
+    flex-direction: column;
     width: 100%;
     min-height: 100vh;
     min-height: 100svh;
-    display: flex;
-    flex-direction: column;
-    position: relative;
-    isolation: isolate;
     font-family: 'Inter', sans-serif;
 }
+
 
 /* =====================================
    BACKGROUND IMAGE
@@ -39,24 +64,25 @@
 
 .background {
     position: absolute;
-    top: 100px;
+    top: 0;
     left: 0;
-    width: 100%;
-    height: calc(100% - 100px);
-    overflow: hidden;
     z-index: -1;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
 }
 
 .background img {
+    display: block;
     width: 100%;
     height: 100%;
     object-fit: cover;
     object-position: center;
-    display: block;
 }
 
+
 /* =====================================
-   PAGE ANIMATION
+   PAGE INTRO ANIMATION
 ===================================== */
 
 .info {
@@ -76,6 +102,7 @@
     }
 }
 
+
 /* =====================================
    PORTFOLIO HEADING
 ===================================== */
@@ -86,49 +113,50 @@
 }
 
 .portfolio h2 {
-    color: var(--accent-color);
     position: relative;
     left: clamp(0px, 18vw, 250px);
+    color: var(--accent-color);
     font-family: 'Inter', sans-serif;
     font-size: clamp(13px, 1.2vw, 15px);
     font-weight: 500;
 }
 
+
 /* =====================================
-   INTRODUCTION / INFO
+   HERO INTRODUCTION
 ===================================== */
 
 .info {
+    position: relative;
+    z-index: 1;
     width: 55%;
     margin-top: 40px;
     margin-left: 8%;
-    position: relative;
-    z-index: 1;
 }
 
 .info h1 {
+    color: var(--text-color);
     font-family: 'Poppins', sans-serif;
     font-size: clamp(25px, 4vw, 55px);
     font-weight: 700;
-    color: var(--text-color);
     line-height: 1.15;
 }
 
 .info h3 {
+    color: var(--text-color);
     font-family: 'Inter', sans-serif;
     font-size: clamp(14px, 1.55vw, 20px);
     font-weight: 600;
     letter-spacing: 1px;
     line-height: 1.5;
-    color: var(--text-color);
 }
 
 .info h4 {
     margin-left: 3%;
-    animation: forwards 0.2s ease-in;
     color: var(--text-color);
     font-family: 'Inter', sans-serif;
     font-weight: 600;
+    animation: forwards 0.2s ease-in;
 }
 
 .info span {
@@ -151,28 +179,29 @@
 
 .info h6 {
     padding-top: 12px;
+    color: var(--text-color);
     font-family: 'Inter', sans-serif;
     font-size: 13px;
     font-weight: 600;
-    color: var(--text-color);
     line-height: 1.6;
 }
 
+
 /* =====================================
-   HIRE ME BUTTON
+   HERO BUTTON
 ===================================== */
 
 .info a {
-    text-decoration: none;
-    color: #FFFFFF;
-    background: var(--primary-color);
-    font-family: 'Inter', sans-serif;
-    font-size: 14px;
-    font-weight: 600;
+    display: inline-block;
     margin: clamp(20px, 3vw, 40px) 0;
     padding: 10px 18px;
     border-radius: 10px;
-    display: inline-block;
+    background: var(--primary-color);
+    color: #FFFFFF;
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
     transition: 0.4s ease;
 }
 
@@ -181,9 +210,71 @@
     color: #FFFFFF;
 }
 
+
+/* =====================================
+   HERO ACTION BUTTONS
+===================================== */
+
+.hero-actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 10px;
+}
+
+.hero-actions a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 13px 22px;
+    border-radius: 7px;
+    font-family: 'Inter', sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.hero-actions .hero-button {
+    background: var(--home-burgundy);
+    color: var(--home-white);
+}
+
+.hero-actions .hero-button:hover {
+    transform: translateY(-3px);
+    background: var(--home-gold);
+    color: var(--home-dark);
+}
+
+.hero-actions .hero-button span,
+.hero-actions .hero-secondary span {
+    font-size: 16px;
+}
+
+.hero-actions .hero-secondary {
+    border: 1px solid var(--home-burgundy);
+    background: transparent;
+    color: var(--home-burgundy);
+}
+
+.hero-actions .hero-secondary:hover {
+    background: var(--home-burgundy);
+    color: var(--home-white);
+}
+
+.hero-note {
+    margin-top: 15px;
+    color: var(--home-muted);
+    font-size: 12px;
+    letter-spacing: 0.3px;
+}
+
+
 /* =====================================
    WEBSITE SHOWCASE
-   2 COLUMNS / 2 ROWS
 ===================================== */
 
 .website-showcase {
@@ -198,17 +289,17 @@
 .website-card {
     position: relative;
     overflow: hidden;
-    border-radius: 14px;
-    border: 2px solid rgba(255, 255, 255, 0.5);
     aspect-ratio: 16 / 10;
+    border: 2px solid rgba(255, 255, 255, 0.5);
+    border-radius: 14px;
     transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
 .website-card img {
+    display: block;
     width: 100%;
     height: 100%;
     object-fit: cover;
-    display: block;
     transition: transform 0.4s ease;
 }
 
@@ -218,11 +309,11 @@
     left: 0;
     width: 100%;
     padding: 12px 8px;
-    color: #fff;
     background: linear-gradient(
         transparent,
         rgba(0, 0, 0, 0.85)
     );
+    color: #FFFFFF;
     font-size: 13px;
     font-weight: 600;
     text-align: center;
@@ -237,6 +328,7 @@
     transform: scale(1.08);
 }
 
+
 /* =====================================
    HOMEPAGE PROFILE IMAGE
 ===================================== */
@@ -245,17 +337,15 @@
     position: absolute;
     top: 50%;
     right: 8%;
-    width: 32%;
-    max-width: 380px;
+    z-index: 1;
     display: flex;
+    flex-direction: column;
     justify-content: center;
     align-items: center;
+    width: 32%;
+    max-width: 380px;
     transform: translateY(-50%);
-    z-index: 1;
-    flex-direction: column;
 }
-
-/* PROFILE CARD */
 
 .homepage .profile-card {
     position: relative;
@@ -266,19 +356,15 @@
     box-shadow: 0 20px 45px rgba(0, 0, 0, 0.15);
 }
 
-/* PROFILE PHOTO */
-
 .homepage .image .profile {
     display: block;
     width: 100%;
     height: 460px;
-    object-fit: cover;
-    object-position: center top;
     border: none;
     border-radius: 14px;
+    object-fit: cover;
+    object-position: center top;
 }
-
-/* PROFILE CAPTION */
 
 .homepage .profile-caption {
     position: absolute;
@@ -286,84 +372,706 @@
     left: 0;
     width: 100%;
     padding: 35px 15px 18px;
-    text-align: center;
     background: linear-gradient(
         transparent,
         rgba(0, 0, 0, 0.75)
     );
+    text-align: center;
 }
 
 .homepage .profile-caption h3 {
+    color: #FFFFFF;
     font-family: 'Poppins', sans-serif;
     font-size: 20px;
     font-weight: 700;
-    color: #FFFFFF;
 }
 
 .homepage .profile-caption p {
     margin-top: 4px;
+    color: #FFFFFF;
     font-family: 'Inter', sans-serif;
     font-size: 14px;
     font-weight: 500;
-    color: #FFFFFF;
 }
 
 .homepage .profile-tagline {
     margin-top: 12px;
-    text-align: center;
+    color: var(--primary-color);
     font-family: 'Inter', sans-serif;
     font-size: 11px;
     font-weight: 600;
     letter-spacing: 2px;
+    text-align: center;
+}
+
+
+/* =====================================
+   SOCIAL MEDIA ICONS
+===================================== */
+
+.icons {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    margin-top: 0;
+    margin-left: 8%;
+}
+
+.icons a {
+    color: var(--text-color);
+    text-decoration: none;
+}
+
+.icons ion-icon {
+    color: #25332D;
+    font-size: clamp(23px, 2.3vw, 30px);
+    transition: 0.4s ease;
+}
+
+.icons ion-icon:hover {
     color: var(--primary-color);
 }
 
+
 /* =====================================
-   SMALL DESKTOP RESPONSIVE
+   SCROLL REVEAL ANIMATION
+===================================== */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(35px);
+    transition:
+        opacity 0.8s ease,
+        transform 0.8s ease;
+}
+
+.reveal.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+/* =====================================
+   GENERAL SECTION STYLING
+===================================== */
+
+.intro-section,
+.services-section,
+.about-preview,
+.why-section {
+    width: 100%;
+    padding: 85px 7%;
+}
+
+.section-label {
+    display: inline-block;
+    margin-bottom: 14px;
+    color: var(--home-burgundy);
+    font-family: 'Inter', sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.section-heading {
+    max-width: 750px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.section-heading h2,
+.intro-section h2,
+.about-preview h2 {
+    color: var(--home-dark);
+    font-family: 'Poppins', sans-serif;
+    font-size: clamp(27px, 3.5vw, 40px);
+    font-weight: 700;
+    line-height: 1.25;
+}
+
+.section-heading p,
+.intro-section p,
+.services-section p,
+.about-preview p,
+.why-section p {
+    color: var(--home-muted);
+    font-family: 'Inter', sans-serif;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.section-heading p {
+    max-width: 650px;
+    margin: 12px auto 0;
+}
+
+
+/* =====================================
+   INTRODUCTION SECTION
+===================================== */
+
+.intro-section {
+    background: var(--home-white);
+    text-align: center;
+}
+
+.intro-section h2 {
+    max-width: 850px;
+    margin: 0 auto 18px;
+}
+
+.intro-section h2 span,
+.about-preview h2 span {
+    display: block;
+    color: var(--home-burgundy);
+}
+
+.intro-section p {
+    max-width: 760px;
+    margin: 0 auto;
+}
+
+.text-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    margin-top: 22px;
+    color: var(--home-burgundy);
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.text-link:hover {
+    color: var(--home-gold);
+    gap: 14px;
+}
+
+
+/* =====================================
+   SERVICES SECTION
+===================================== */
+
+.services-section {
+    background: var(--home-light);
+    text-align: center;
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 22px;
+    max-width: 1250px;
+    margin: 40px auto 0;
+}
+
+.service-card {
+    position: relative;
+    padding: 32px 24px;
+    overflow: hidden;
+    border: 1px solid rgba(101, 13, 43, 0.08);
+    border-radius: 14px;
+    background: var(--home-white);
+    text-align: left;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08);
+}
+
+.service-number {
+    position: absolute;
+    top: 18px;
+    right: 20px;
+    color: rgba(101, 13, 43, 0.15);
+    font-family: 'Poppins', sans-serif;
+    font-size: 25px;
+    font-weight: 700;
+}
+
+.service-icon {
+    margin-bottom: 20px;
+}
+
+.service-icon ion-icon {
+    color: var(--home-burgundy);
+    font-size: 36px;
+}
+
+.service-card h3 {
+    margin-bottom: 12px;
+    color: var(--home-dark);
+    font-family: 'Poppins', sans-serif;
+    font-size: 17px;
+    font-weight: 600;
+}
+
+.service-card p {
+    font-size: 14px;
+}
+
+
+/* =====================================
+   ABOUT PREVIEW
+===================================== */
+
+.about-preview {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 65px;
+    background: var(--home-white);
+}
+
+.about-preview-image {
+    width: 100%;
+    overflow: hidden;
+    border-radius: 16px;
+    background: var(--home-light);
+}
+
+.about-preview-image img {
+    display: block;
+    width: 100%;
+    max-width: 500px;
+    height: 480px;
+    margin: 0 auto;
+    object-fit: cover;
+    object-position: center top;
+}
+
+.about-preview-content h2 {
+    margin-bottom: 20px;
+}
+
+.about-preview-content p {
+    margin-bottom: 15px;
+}
+
+.section-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 15px;
+    padding: 12px 25px;
+    border-radius: 8px;
+    background: var(--home-burgundy);
+    color: var(--home-white);
+    font-family: 'Inter', sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.section-button:hover {
+    transform: translateY(-3px);
+    background: var(--home-gold);
+    color: var(--home-dark);
+}
+
+
+/* =====================================
+   WHY OYJ WEB
+===================================== */
+
+.why-section {
+    background: var(--home-white);
+    text-align: center;
+}
+
+.why-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 22px;
+    max-width: 1250px;
+    margin: 40px auto 0;
+}
+
+.why-card {
+    padding: 30px 22px;
+    border: 1px solid rgba(101, 13, 43, 0.08);
+    border-radius: 14px;
+    background: var(--home-light);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.why-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.07);
+}
+
+.why-card ion-icon {
+    margin-bottom: 16px;
+    color: var(--home-burgundy);
+    font-size: 34px;
+}
+
+.why-card h3 {
+    margin-bottom: 10px;
+    color: var(--home-dark);
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.why-card p {
+    font-size: 14px;
+}
+
+
+/* =====================================
+   CALL TO ACTION
+===================================== */
+
+.cta-section {
+    width: 100%;
+    padding: 90px 7%;
+    background: var(--home-burgundy);
+    text-align: center;
+}
+
+.cta-content {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.cta-label {
+    display: inline-block;
+    margin-bottom: 16px;
+    color: var(--home-gold);
+    font-family: 'Inter', sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.cta-content h2 {
+    color: var(--home-white);
+    font-family: 'Poppins', sans-serif;
+    font-size: clamp(30px, 4vw, 46px);
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.cta-content h2 span {
+    display: block;
+    color: var(--home-gold);
+}
+
+.cta-content p {
+    max-width: 650px;
+    margin: 20px auto 28px;
+    color: rgba(255, 255, 255, 0.8);
+    font-family: 'Inter', sans-serif;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.cta-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 14px 26px;
+    border-radius: 8px;
+    background: var(--home-gold);
+    color: var(--home-dark);
+    font-family: 'Inter', sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.cta-button:hover {
+    transform: translateY(-4px);
+    background: var(--home-white);
+}
+
+
+/* =====================================
+   FOOTER
+===================================== */
+
+.footer {
+    width: 100%;
+    background: #200711;
+    color: var(--home-white);
+}
+
+.footer-main {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1.2fr 1.3fr;
+    gap: 45px;
+    padding: 65px 7%;
+}
+
+.footer-brand h2 {
+    color: var(--home-white);
+    font-family: 'Poppins', sans-serif;
+    font-size: 30px;
+    font-weight: 800;
+}
+
+.footer-brand h2 span {
+    color: var(--home-gold);
+}
+
+.footer-brand h3 {
+    margin-top: 5px;
+    color: var(--home-gold);
+    font-family: 'Inter', sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.footer-brand p {
+    max-width: 330px;
+    margin-top: 18px;
+    color: rgba(255, 255, 255, 0.7);
+    font-family: 'Inter', sans-serif;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.footer-socials {
+    display: flex;
+    gap: 12px;
+    margin-top: 22px;
+}
+
+.footer-socials a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 50%;
+    color: var(--home-gold);
+    font-size: 19px;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.footer-socials a:hover {
+    border-color: var(--home-gold);
+    background: var(--home-gold);
+    color: var(--home-dark);
+}
+
+.footer-column h3 {
+    margin-bottom: 22px;
+    color: var(--home-gold);
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.footer-column ul {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+    list-style: none;
+}
+
+.footer-column li,
+.footer-column p {
+    color: rgba(255, 255, 255, 0.7);
+    font-family: 'Inter', sans-serif;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.footer-column li a {
+    color: rgba(255, 255, 255, 0.7);
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.footer-column li a:hover {
+    padding-left: 4px;
+    color: var(--home-gold);
+}
+
+.footer-contact p {
+    display: flex;
+    align-items: flex-start;
+    gap: 9px;
+}
+
+.footer-contact p ion-icon {
+    flex-shrink: 0;
+    color: var(--home-gold);
+    font-size: 18px;
+}
+
+.footer-contact-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    margin-top: 18px;
+    color: var(--home-gold);
+    font-family: 'Inter', sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.footer-contact-link:hover {
+    color: var(--home-white);
+}
+
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 22px 7%;
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.footer-bottom p {
+    color: rgba(255, 255, 255, 0.6);
+    font-family: 'Inter', sans-serif;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.footer-bottom span {
+    color: var(--home-gold);
+    font-weight: 600;
+}
+
+
+/* =====================================
+   LAPTOP & TABLET RESPONSIVE
+   1200px BELOW
 ===================================== */
 
 @media (max-width: 1200px) {
 
-    .info {
-        margin-top: 35px;
+    .main {
+        height: auto;
+        min-height: 100vh;
+        min-height: 100svh;
+        overflow: visible;
     }
-
-    .homepage .image {
-        right: 5%;
-        width: 34%;
-    }
-}
-
-/* =====================================
-   TABLET RESPONSIVE
-===================================== */
-
-@media (max-width: 900px) {
 
     .portfolio {
         width: 90%;
     }
 
     .portfolio h2 {
-        left: 15%;
+        left: 0;
+        text-align: center;
     }
 
     .info {
-        width: 55%;
-        margin-left: 5%;
-        margin-top: 20px;
+        width: 84%;
+        max-width: 900px;
+        margin: 35px auto 0;
+        text-align: center;
     }
 
     .info h1 {
-        font-size: clamp(35px, 5.5vw, 50px);
+        font-size: clamp(35px, 5vw, 50px);
     }
 
     .info h3 {
-        font-size: clamp(14px, 2vw, 17px);
+        font-size: clamp(14px, 2vw, 18px);
     }
 
     .website-showcase {
-        max-width: 100%;
+        width: 100%;
+        max-width: 680px;
+        margin: 20px auto;
+    }
+
+    .homepage .image {
+        position: relative;
+        top: auto;
+        right: auto;
+        width: min(60%, 380px);
+        height: auto;
+        max-width: 380px;
+        margin: 35px auto 45px;
+        transform: none;
+    }
+
+    .homepage .profile-card {
+        width: 100%;
+        max-width: 380px;
+    }
+
+    .homepage .image .profile {
+        width: 100%;
+        height: clamp(300px, 40vw, 420px);
+    }
+
+    .icons {
+        justify-content: center;
+        margin: 15px auto 25px;
+    }
+
+    .background {
+        height: calc(100% - 100px);
+    }
+}
+
+
+/* =====================================
+   TABLET RESPONSIVE
+   1000px BELOW
+===================================== */
+
+@media (max-width: 1000px) {
+
+    .services-grid,
+    .why-grid,
+    .process-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .website-types ul {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .about-preview {
+        gap: 35px;
+    }
+
+    .footer-main {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 40px;
+    }
+}
+
+
+/* =====================================
+   TABLET RESPONSIVE
+   900px BELOW
+===================================== */
+
+@media (max-width: 900px) {
+
+    .info {
+        width: 88%;
+        margin-top: 25px;
+    }
+
+    .info h1 {
+        font-size: clamp(32px, 5.5vw, 46px);
+    }
+
+    .website-showcase {
+        max-width: 600px;
         gap: 12px;
     }
 
@@ -372,42 +1080,133 @@
     }
 
     .homepage .image {
-        right: 3%;
-        width: 38%;
+        width: min(65%, 360px);
     }
 
     .homepage .image .profile {
         height: 380px;
     }
-
-    .icons {
-        margin-left: 5%;
-    }
 }
+
 
 /* =====================================
    MOBILE RESPONSIVE
+   600px BELOW
+===================================== */
+
+@media (max-width: 600px) {
+
+    .intro-section,
+    .services-section,
+    .about-preview,
+    .why-section,
+    .website-types,
+    .work-process {
+        padding: 55px 6%;
+    }
+
+    .section-heading h2,
+    .intro-section h2,
+    .about-preview h2,
+    .process-heading h2 {
+        font-size: 27px;
+    }
+
+    .section-heading p,
+    .intro-section p,
+    .services-section p,
+    .about-preview p,
+    .why-section p,
+    .process-heading p {
+        font-size: 14px;
+    }
+
+    .services-grid,
+    .why-grid,
+    .process-container {
+        grid-template-columns: 1fr;
+        gap: 16px;
+        margin-top: 28px;
+    }
+
+    .service-card,
+    .why-card,
+    .process-card {
+        padding: 26px 22px;
+    }
+
+    .about-preview {
+        grid-template-columns: 1fr;
+        gap: 28px;
+        text-align: center;
+    }
+
+    .about-preview-image img {
+        max-width: 380px;
+        height: 380px;
+    }
+
+    .website-types ul {
+        grid-template-columns: 1fr;
+        gap: 10px;
+        margin-top: 28px;
+    }
+
+    .website-types li {
+        padding: 14px;
+    }
+
+    .cta-section {
+        padding: 65px 6%;
+    }
+
+    .cta-content h2 {
+        font-size: 29px;
+    }
+
+    .cta-content p {
+        font-size: 14px;
+    }
+
+    .footer-main {
+        grid-template-columns: 1fr;
+        gap: 35px;
+        padding: 50px 7%;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        padding: 20px 7%;
+        text-align: center;
+    }
+
+    .hero-actions {
+        justify-content: center;
+    }
+
+    .hero-note {
+        text-align: center;
+    }
+}
+
+
+/* =====================================
+   MOBILE HERO RESPONSIVE
    580px BELOW
 ===================================== */
 
 @media (max-width: 580px) {
 
     .main {
-        display: flex;
-        flex-direction: column;
+        height: auto;
         min-height: 100vh;
         min-height: 100svh;
-        height: auto;
         overflow: hidden;
     }
-
-    /* BACKGROUND */
 
     .background {
         height: 100%;
     }
-
-    /* PORTFOLIO HEADING */
 
     .portfolio {
         width: 90%;
@@ -420,11 +1219,9 @@
         font-size: clamp(12px, 3.5vw, 14px);
     }
 
-    /* INTRODUCTION */
-
     .info {
         width: 90%;
-        margin: 5px auto 0;
+        margin: 20px auto 0;
         text-align: center;
     }
 
@@ -453,13 +1250,11 @@
         font-size: 13px;
     }
 
-    /* WEBSITE SHOWCASE */
-
     .website-showcase {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
+        width: 100%;
         max-width: 440px;
-        gap: 10px;
         margin: 15px auto;
+        gap: 10px;
     }
 
     .website-card {
@@ -467,25 +1262,22 @@
     }
 
     .website-card span {
-        font-size: 11px;
         padding: 8px 4px;
+        font-size: 11px;
     }
-
-    /* PROFILE IMAGE */
 
     .homepage .image {
         position: relative;
         top: auto;
         right: auto;
-        width: 100%;
-        max-width: none;
-        height: auto;
-        margin: 20px auto 0;
-        transform: none;
         display: flex;
         justify-content: center;
         align-items: center;
-        overflow: visible;
+        width: 100%;
+        height: auto;
+        max-width: none;
+        margin: 25px auto 35px;
+        transform: none;
     }
 
     .homepage .profile-card {
@@ -508,8 +1300,6 @@
         font-size: 13px;
     }
 
-    /* SOCIAL ICONS */
-
     .icons {
         justify-content: center;
         gap: 22px;
@@ -520,6 +1310,7 @@
         font-size: 25px;
     }
 }
+
 
 /* =====================================
    SMALL MOBILE
@@ -533,7 +1324,7 @@
     }
 
     .info {
-        margin-top: 5px;
+        margin-top: 36px;
     }
 
     .info h1 {
@@ -550,20 +1341,76 @@
         font-size: 12px;
     }
 
+    .website-showcase {
+        gap: 8px;
+    }
+
     .homepage .image .profile {
         height: 300px;
     }
 
     .icons {
+        gap: 18px;
         margin-top: 12px;
         margin-bottom: 15px;
-        gap: 18px;
     }
 
     .icons ion-icon {
         font-size: 23px;
     }
 }
+
+
+/* =====================================
+   EXTRA SMALL MOBILE
+   360px BELOW
+===================================== */
+
+@media (max-width: 360px) {
+
+    .intro-section,
+    .services-section,
+    .about-preview,
+    .why-section,
+    .website-types,
+    .work-process {
+        padding: 45px 5%;
+    }
+
+    .section-heading h2,
+    .intro-section h2,
+    .about-preview h2,
+    .process-heading h2 {
+        font-size: 24px;
+    }
+
+    .hero-actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .hero-actions a {
+        width: 100%;
+    }
+
+    .about-preview-image img {
+        height: 300px;
+    }
+
+    .cta-content h2 {
+        font-size: 25px;
+    }
+
+    .footer-brand h2 {
+        font-size: 26px;
+    }
+
+    .info {
+        margin-top: 38px;
+    }
+
+}
+
 
 /* =====================================
    EXTRA SMALL MOBILE
@@ -577,7 +1424,7 @@
     }
 
     .info {
-        margin-top: 5px;
+        margin-top: 40px;
     }
 
     .info h1 {
@@ -588,6 +1435,14 @@
         font-size: 12px;
     }
 
+    .website-card span {
+        font-size: 10px;
+    }
+
+    .homepage .profile-card {
+        width: 90%;
+    }
+
     .homepage .image .profile {
         height: 260px;
     }
@@ -595,214 +1450,4 @@
     .icons {
         gap: 15px;
     }
-}
-
-/* =====================================
-   SOCIAL MEDIA ICONS
-===================================== */
-
-.icons {
-    display: flex;
-    align-items: center;
-    gap: 22px;
-    margin-left: 8%;
-    margin-top: 0;
-    position: relative;
-    z-index: 2;
-}
-
-.icons a {
-    text-decoration: none;
-    color: var(--text-color);
-}
-
-.icons ion-icon {
-    color: #25332D;
-    font-size: clamp(23px, 2.3vw, 30px);
-    transition: 0.4s ease;
-}
-
-.icons ion-icon:hover {
-    color: var(--primary-color);
-}
-
-
-/* =====================================
-   RESPONSIVE HERO LAYOUT FIX
-   OYJ WEB
-===================================== */
-
-/* LAPTOP & TABLET */
-@media (max-width: 1200px) {
-
-    .main {
-        display: flex;
-        flex-direction: column;
-        height: auto;
-        min-height: 100vh;
-        min-height: 100svh;
-        overflow: visible;
-    }
-
-    /* INTRODUCTION */
-
-    .info {
-        width: 84%;
-        max-width: 900px;
-        margin: 35px auto 0;
-        text-align: center;
-    }
-
-    /* WEBSITE SHOWCASE */
-
-    .website-showcase {
-        width: 100%;
-        max-width: 680px;
-        margin: 20px auto;
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-
-    /* PROFILE IMAGE */
-
-    .homepage .image {
-        position: relative;
-        top: auto;
-        right: auto;
-        transform: none;
-
-        width: min(60%, 380px);
-        max-width: 380px;
-        height: auto;
-
-        margin: 35px auto 45px;
-
-        display: flex;
-        flex-direction: column;
-        justify-content: center;
-        align-items: center;
-    }
-
-    .homepage .profile-card {
-        width: 100%;
-        max-width: 380px;
-    }
-
-    .homepage .image .profile {
-        width: 100%;
-        height: clamp(300px, 40vw, 420px);
-        object-fit: cover;
-        object-position: center top;
-    }
-
-    /* BACKGROUND */
-
-    .background {
-        height: calc(100% - 100px);
-    }
-}
-
-@media (max-width: 720px){
-    .homepage .info {
-        margin-top: -10px;
-    }
-}
-
-/* =====================================
-   MOBILE RESPONSIVE
-===================================== */
-
-@media (max-width: 580px) {
-
-    .info {
-        width: 90%;
-        margin: 20px auto 0;
-    }
-
-    .website-showcase {
-        width: 100%;
-        max-width: 440px;
-        gap: 10px;
-    }
-
-    .homepage .image {
-        width: 100%;
-        max-width: none;
-        margin: 25px auto 35px;
-    }
-
-    .homepage .profile-card {
-        width: 85%;
-        max-width: 320px;
-    }
-
-    .homepage .image .profile {
-        height: 350px;
-    }
-
-    .homepage .info {
-        margin-top: -15px;
-    }
-}
-
-
-/* =====================================
-   SMALL MOBILE
-===================================== */
-
-@media (max-width: 420px) {
-
-    .homepage .image .profile {
-        height: 300px;
-    }
-
-    .website-showcase {
-        gap: 8px;
-    }
-
-    .homepage .info {
-        margin-top: -25px;
-    }
-}
-
-
-/* =====================================
-   EXTRA SMALL MOBILE
-===================================== */
-
-@media (max-width: 320px) {
-
-    .homepage .profile-card {
-        width: 90%;
-    }
-
-    .homepage .image .profile {
-        height: 260px;
-    }
-
-    .website-card span {
-        font-size: 10px;
-    }
-
-    .homepage .info {
-        margin-top: -35px;
-    }
-}
-
-
-
-/* ==============================
-   SCROLL REVEAL ANIMATION
-================================= */
-
-.reveal {
-    opacity: 0;
-    transform: translateY(35px);
-    transition:
-        opacity 0.8s ease,
-        transform 0.8s ease;
-}
-
-.reveal.show {
-    opacity: 1;
-    transform: translateY(0);
 }

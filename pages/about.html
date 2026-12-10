@@ -43,58 +43,62 @@
 
 <body>
 
-    <div class="main">
+    <!-- =====================================
+         NAVIGATION BAR
+    ====================================== -->
 
-        <!-- NAVIGATION BAR -->
-<div class="navbar">
+    <div class="navbar">
 
-    <a href="/index.html" class="logo">
-        <img src="/assets/images/brand.png" alt="OYJ">
-        <span>WEB</span>
-    </a>
+        <a href="/index.html" class="logo">
+            <img src="/assets/images/brand.png" alt="OYJ">
+            <span>WEB</span>
+        </a>
 
-    <!-- HAMBURGER BUTTON -->
-    <button class="navbar-toggle"
+        <!-- HAMBURGER BUTTON -->
+        <button class="navbar-toggle"
             type="button"
             aria-label="Toggle navigation"
-            aria-expanded="false">
+            aria-expanded="false"
+            aria-controls="main-navigation">
 
-        <span></span>
-        <span></span>
-        <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
 
-    </button>
+        </button>
 
-    <!-- NAVIGATION LINKS -->
-    <ul>
-        <li><a href="../index.html">HOME</a></li>
-        <li><a href="../pages/skills.html">SKILLS</a></li>
-       <li><a href="about.html" class="active">ABOUT</a></li>
-        <li><a href="../pages/contact.html">CONTACT</a></li>
-    </ul>
+        <!-- NAVIGATION LINKS -->
+        <ul id="main-navigation">
+            <li><a href="../index.html">HOME</a></li>
+            <li><a href="../pages/skills.html">SKILLS</a></li>
+            <li><a href="about.html" class="active">ABOUT</a></li>
+            <li><a href="../pages/contact.html">CONTACT</a></li>
+        </ul>
 
-</div>
+    </div>
 
 
-        <!-- ==============================
-             BACKGROUND IMAGE
-        =============================== -->
+    <!-- =====================================
+         MAIN CONTENT
+    ====================================== -->
 
+    <div class="main">
+
+        <!-- BACKGROUND IMAGE -->
         <div class="background">
             <img src="../assets/images/bg.jpg" alt="Portfolio Background">
         </div>
 
 
-        <!-- ==============================
+        <!-- =====================================
              ABOUT SECTION
-        =============================== -->
+        ====================================== -->
 
         <section class="about-section">
 
             <div class="about-container">
 
                 <!-- ABOUT CONTENT -->
-
                 <div class="about-content">
 
                     <span class="about-label">GET TO KNOW ME</span>
@@ -152,7 +156,6 @@
 
 
                 <!-- ABOUT IMAGE -->
-
                 <div class="about-image">
 
                     <img src="../assets/images/myprofile4.png"
@@ -171,124 +174,156 @@
 
     </div>
 
-<!-- CALL TO ACTION -->
-        <section class="cta-section reveal">
 
-            <div class="cta-content">
-                <span class="cta-label">HAVE A PROJECT IN MIND?</span>
+    <!-- =====================================
+         CALL TO ACTION
+    ====================================== -->
 
-                <h2>LET'S BUILD SOMETHING<br>
-                    <span>GREAT TOGETHER.</span>
-                </h2>
+    <section class="cta-section reveal">
+
+        <div class="cta-content">
+
+            <span class="cta-label">HAVE A PROJECT IN MIND?</span>
+
+            <h2>
+                LET'S BUILD SOMETHING<br>
+                <span>GREAT TOGETHER.</span>
+            </h2>
+
+            <p>
+                Have an idea for your website?
+                Let's turn your vision into a modern digital experience.
+            </p>
+
+            <a href="/pages/contact.html" class="cta-button">
+                LET'S TALK <span>↗</span>
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================
+         FOOTER
+    ====================================== -->
+
+    <footer class="footer">
+
+        <div class="footer-main">
+
+            <!-- BRAND -->
+            <div class="footer-brand">
+
+                <h2>OYJ <span>WEB</span></h2>
+
+                <h3>Turning Ideas Into Digital Experiences.</h3>
 
                 <p>
-                    Have an idea for your website?
-                    Let's turn your vision into a modern digital experience.
+                    I create modern, responsive, and user-friendly
+                    websites that help businesses and individuals
+                    build a strong online presence.
                 </p>
 
-                <a href="/pages/contact.html" class="cta-button">
-                    LET'S TALK <span>↗</span>
-                </a>
-            </div>
+                <div class="footer-socials">
 
-        </section>
-   
-<!-- FOOTER -->
-<footer class="footer">
+                    <a href="https://www.facebook.com/profile.php?id=61597111976648"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="social-icon"
+                       aria-label="Facebook">
 
-    <div class="footer-main">
+                        <ion-icon name="logo-facebook"></ion-icon>
 
-        <!-- BRAND -->
-        <div class="footer-brand">
-            <h2>OYJ <span>WEB</span></h2>
+                    </a>
 
-            <h3>Turning Ideas Into Digital Experiences.</h3>
+                    <a href="https://github.com/oscaryasisjr"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="social-icon"
+                       aria-label="GitHub">
 
-            <p>
-                I create modern, responsive, and user-friendly
-                websites that help businesses and individuals
-                build a strong online presence.
-            </p>
+                        <ion-icon name="logo-github"></ion-icon>
 
-            <div class="footer-socials">
+                    </a>
 
-                <a href="https://www.facebook.com/profile.php?id=61597111976648"
-                   target="_blank"
-                   rel="noopener noreferrer"
-                   class="social-icon"
-                   aria-label="Facebook">
-                    <ion-icon name="logo-facebook"></ion-icon>
-                </a>
-
-                <a href="https://github.com/oscaryasisjr"
-                   target="_blank"
-                   rel="noopener noreferrer"
-                   class="social-icon"
-                   aria-label="GitHub">
-                    <ion-icon name="logo-github"></ion-icon>
-                </a>
+                </div>
 
             </div>
+
+
+            <!-- QUICK LINKS -->
+            <div class="footer-column">
+
+                <h3>QUICK LINKS</h3>
+
+                <ul>
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="/pages/skills.html">Skills</a></li>
+                    <li><a href="/pages/about.html">About</a></li>
+                    <li><a href="/pages/contact.html">Contact</a></li>
+                </ul>
+
+            </div>
+
+
+            <!-- SERVICES -->
+            <div class="footer-column">
+
+                <h3>WHAT I DO</h3>
+
+                <ul>
+                    <li>Website Design</li>
+                    <li>Front-End Development</li>
+                    <li>Responsive Web Design</li>
+                    <li>Website Maintenance</li>
+                </ul>
+
+            </div>
+
+
+            <!-- CONTACT -->
+            <div class="footer-column footer-contact">
+
+                <h3>GET IN TOUCH</h3>
+
+                <p>
+                    <ion-icon name="location-outline"></ion-icon>
+                    Danao City, Cebu, Philippines
+                </p>
+
+                <a href="/pages/contact.html" class="footer-contact-link">
+                    Let's work together
+                    <ion-icon name="arrow-forward-outline"></ion-icon>
+                </a>
+
+            </div>
+
         </div>
 
-        <!-- QUICK LINKS -->
-        <div class="footer-column">
-            <h3>QUICK LINKS</h3>
 
-            <ul>
-                <li><a href="../index.html">Home</a></li>
-                <li><a href="/pages/skills.html">Skills</a></li>
-                <li><a href="/pages/about.html">About</a></li>
-                <li><a href="/pages/contact.html">Contact</a></li>
-            </ul>
-        </div>
+        <!-- BOTTOM FOOTER -->
+        <div class="footer-bottom">
 
-        <!-- SERVICES -->
-        <div class="footer-column">
-            <h3>WHAT I DO</h3>
-
-            <ul>
-                <li>Website Design</li>
-                <li>Front-End Development</li>
-                <li>Responsive Web Design</li>
-                <li>Website Maintenance</li>
-            </ul>
-        </div>
-
-        <!-- CONTACT -->
-        <div class="footer-column footer-contact">
-            <h3>GET IN TOUCH</h3>
+            <p>© 2026 OYJ WEB. All Rights Reserved.</p>
 
             <p>
-                <ion-icon name="location-outline"></ion-icon>
-                Danao City, Cebu, Philippines
+                Designed & Developed by
+                <span>Oscar Yasis Jr.</span>
             </p>
 
-            <a href="/pages/contact.html" class="footer-contact-link">
-                Let's work together
-                <ion-icon name="arrow-forward-outline"></ion-icon>
-            </a>
         </div>
 
-    </div>
-
-    <!-- BOTTOM FOOTER -->
-    <div class="footer-bottom">
-
-        <p>© 2026 OYJ WEB. All Rights Reserved.</p>
-
-        <p>Designed & Developed by <span>Oscar Yasis Jr.</span></p>
-
-    </div>
-
-</footer>
+    </footer>
 
 
-        <!-- IONICONS -->
+    <!-- =====================================
+         SCRIPTS
+    ====================================== -->
+
     <script src="https://unpkg.com/ionicons@5.4.0/dist/ionicons.js"></script>
     <script src="/assets/js/header.js"></script>
     <script src="../assets/js/scroll-reveal.js"></script>
 
 </body>
 </html>
-
