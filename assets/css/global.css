@@ -32,16 +32,6 @@
     box-sizing: border-box;
 }
 
-:root {
-    --home-burgundy: #650D2B;
-    --home-gold: #D4A373;
-    --home-white: #FFFFFF;
-    --home-light: #F8F6F4;
-    --home-dark: #252525;
-    --home-muted: #666666;
-}
-
-
 /* =====================================
    MAIN HOMEPAGE
 ===================================== */
@@ -239,35 +229,36 @@
 }
 
 .hero-actions .hero-button {
-    background: var(--home-burgundy);
-    color: var(--home-white);
+    background: var(--primary-color);
+    color: var(--white-color);
 }
 
 .hero-actions .hero-button:hover {
     transform: translateY(-3px);
-    background: var(--home-gold);
-    color: var(--home-dark);
+    background: var(--accent-color);
+    color: var(--text-color);
 }
 
 .hero-actions .hero-button span,
 .hero-actions .hero-secondary span {
+    color: var(--white-color);
     font-size: 16px;
 }
 
 .hero-actions .hero-secondary {
-    border: 1px solid var(--home-burgundy);
+    border: 1px solid var(--primary-color);
     background: transparent;
-    color: var(--home-burgundy);
+    color: var(--primary-color);
 }
 
 .hero-actions .hero-secondary:hover {
-    background: var(--home-burgundy);
-    color: var(--home-white);
+    background: var(--primary-color);
+    color: var(--white-color);
 }
 
 .hero-note {
     margin-top: 15px;
-    color: var(--home-muted);
+    color: var(--text-color);
     font-size: 12px;
     letter-spacing: 0.3px;
 }
@@ -468,7 +459,7 @@
 .section-label {
     display: inline-block;
     margin-bottom: 14px;
-    color: var(--home-burgundy);
+    color: var(--primary-color);
     font-family: 'Inter', sans-serif;
     font-size: 12px;
     font-weight: 700;
@@ -484,7 +475,7 @@
 .section-heading h2,
 .intro-section h2,
 .about-preview h2 {
-    color: var(--home-dark);
+    color: var(--text-color);
     font-family: 'Poppins', sans-serif;
     font-size: clamp(27px, 3.5vw, 40px);
     font-weight: 700;
@@ -513,7 +504,7 @@
 ===================================== */
 
 .intro-section {
-    background: var(--home-white);
+    background: var(--bg-color);
     text-align: center;
 }
 
@@ -525,7 +516,7 @@
 .intro-section h2 span,
 .about-preview h2 span {
     display: block;
-    color: var(--home-burgundy);
+    color: var(--primary-color);
 }
 
 .intro-section p {
@@ -538,7 +529,7 @@
     align-items: center;
     gap: 9px;
     margin-top: 22px;
-    color: var(--home-burgundy);
+    color: var(--primary-color);
     font-family: 'Inter', sans-serif;
     font-size: 14px;
     font-weight: 700;
@@ -547,7 +538,7 @@
 }
 
 .text-link:hover {
-    color: var(--home-gold);
+    color: var(--accent-color);
     gap: 14px;
 }
 
@@ -557,7 +548,7 @@
 ===================================== */
 
 .services-section {
-    background: var(--home-light);
+    background: var(--white-color);
     text-align: center;
 }
 
@@ -575,7 +566,7 @@
     overflow: hidden;
     border: 1px solid rgba(101, 13, 43, 0.08);
     border-radius: 14px;
-    background: var(--home-white);
+    background: var(--white-color);
     text-align: left;
     transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
@@ -589,7 +580,7 @@
     position: absolute;
     top: 18px;
     right: 20px;
-    color: rgba(101, 13, 43, 0.15);
+    color: rgba(101, 13, 42, 0.144);
     font-family: 'Poppins', sans-serif;
     font-size: 25px;
     font-weight: 700;
@@ -600,13 +591,13 @@
 }
 
 .service-icon ion-icon {
-    color: var(--home-burgundy);
+    color: var(--primary-color);
     font-size: 36px;
 }
 
 .service-card h3 {
     margin-bottom: 12px;
-    color: var(--home-dark);
+    color: var(--text-color);
     font-family: 'Poppins', sans-serif;
     font-size: 17px;
     font-weight: 600;
@@ -626,14 +617,14 @@
     grid-template-columns: 1fr 1fr;
     align-items: center;
     gap: 65px;
-    background: var(--home-white);
+    background: var(--bg-color);
 }
 
 .about-preview-image {
     width: 100%;
     overflow: hidden;
     border-radius: 16px;
-    background: var(--home-light);
+    background: var(--white-color);
 }
 
 .about-preview-image img {
@@ -661,8 +652,8 @@
     margin-top: 15px;
     padding: 12px 25px;
     border-radius: 8px;
-    background: var(--home-burgundy);
-    color: var(--home-white);
+    background: var(--primary-color);
+    color: var(--white-color);
     font-family: 'Inter', sans-serif;
     font-size: 13px;
     font-weight: 700;
@@ -672,8 +663,8 @@
 
 .section-button:hover {
     transform: translateY(-3px);
-    background: var(--home-gold);
-    color: var(--home-dark);
+    background: var(--accent-color);
+    color: var(--text-color);
 }
 
 
@@ -682,7 +673,7 @@
 ===================================== */
 
 .why-section {
-    background: var(--home-white);
+    background: var(--bg-color);
     text-align: center;
 }
 
@@ -698,7 +689,7 @@
     padding: 30px 22px;
     border: 1px solid rgba(101, 13, 43, 0.08);
     border-radius: 14px;
-    background: var(--home-light);
+    background: var(--bg-color);
     transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
@@ -709,13 +700,13 @@
 
 .why-card ion-icon {
     margin-bottom: 16px;
-    color: var(--home-burgundy);
+    color: var(--primary-color);
     font-size: 34px;
 }
 
 .why-card h3 {
     margin-bottom: 10px;
-    color: var(--home-dark);
+    color: var(--text-color);
     font-family: 'Poppins', sans-serif;
     font-size: 16px;
     font-weight: 600;
@@ -733,7 +724,7 @@
 .cta-section {
     width: 100%;
     padding: 90px 7%;
-    background: var(--home-burgundy);
+    background: var(--primary-color);
     text-align: center;
 }
 
@@ -745,7 +736,7 @@
 .cta-label {
     display: inline-block;
     margin-bottom: 16px;
-    color: var(--home-gold);
+    color: var(--bg-color);
     font-family: 'Inter', sans-serif;
     font-size: 12px;
     font-weight: 700;
@@ -753,7 +744,7 @@
 }
 
 .cta-content h2 {
-    color: var(--home-white);
+    color: var(--white-color);
     font-family: 'Poppins', sans-serif;
     font-size: clamp(30px, 4vw, 46px);
     font-weight: 700;
@@ -762,7 +753,7 @@
 
 .cta-content h2 span {
     display: block;
-    color: var(--home-gold);
+    color: var(--accent-color);
 }
 
 .cta-content p {
@@ -781,8 +772,8 @@
     gap: 12px;
     padding: 14px 26px;
     border-radius: 8px;
-    background: var(--home-gold);
-    color: var(--home-dark);
+    background: var(--accent-color);
+    color: var(--text-color);
     font-family: 'Inter', sans-serif;
     font-size: 13px;
     font-weight: 700;
@@ -792,161 +783,7 @@
 
 .cta-button:hover {
     transform: translateY(-4px);
-    background: var(--home-white);
-}
-
-
-/* =====================================
-   FOOTER
-===================================== */
-
-.footer {
-    width: 100%;
-    background: #200711;
-    color: var(--home-white);
-}
-
-.footer-main {
-    display: grid;
-    grid-template-columns: 1.5fr 1fr 1.2fr 1.3fr;
-    gap: 45px;
-    padding: 65px 7%;
-}
-
-.footer-brand h2 {
-    color: var(--home-white);
-    font-family: 'Poppins', sans-serif;
-    font-size: 30px;
-    font-weight: 800;
-}
-
-.footer-brand h2 span {
-    color: var(--home-gold);
-}
-
-.footer-brand h3 {
-    margin-top: 5px;
-    color: var(--home-gold);
-    font-family: 'Inter', sans-serif;
-    font-size: 13px;
-    font-weight: 600;
-}
-
-.footer-brand p {
-    max-width: 330px;
-    margin-top: 18px;
-    color: rgba(255, 255, 255, 0.7);
-    font-family: 'Inter', sans-serif;
-    font-size: 13px;
-    line-height: 1.8;
-}
-
-.footer-socials {
-    display: flex;
-    gap: 12px;
-    margin-top: 22px;
-}
-
-.footer-socials a {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    width: 38px;
-    height: 38px;
-    border: 1px solid rgba(255, 255, 255, 0.2);
-    border-radius: 50%;
-    color: var(--home-gold);
-    font-size: 19px;
-    text-decoration: none;
-    transition: 0.3s ease;
-}
-
-.footer-socials a:hover {
-    border-color: var(--home-gold);
-    background: var(--home-gold);
-    color: var(--home-dark);
-}
-
-.footer-column h3 {
-    margin-bottom: 22px;
-    color: var(--home-gold);
-    font-family: 'Poppins', sans-serif;
-    font-size: 14px;
-    font-weight: 700;
-}
-
-.footer-column ul {
-    display: flex;
-    flex-direction: column;
-    gap: 13px;
-    list-style: none;
-}
-
-.footer-column li,
-.footer-column p {
-    color: rgba(255, 255, 255, 0.7);
-    font-family: 'Inter', sans-serif;
-    font-size: 13px;
-    line-height: 1.7;
-}
-
-.footer-column li a {
-    color: rgba(255, 255, 255, 0.7);
-    text-decoration: none;
-    transition: 0.3s ease;
-}
-
-.footer-column li a:hover {
-    padding-left: 4px;
-    color: var(--home-gold);
-}
-
-.footer-contact p {
-    display: flex;
-    align-items: flex-start;
-    gap: 9px;
-}
-
-.footer-contact p ion-icon {
-    flex-shrink: 0;
-    color: var(--home-gold);
-    font-size: 18px;
-}
-
-.footer-contact-link {
-    display: inline-flex;
-    align-items: center;
-    gap: 9px;
-    margin-top: 18px;
-    color: var(--home-gold);
-    font-family: 'Inter', sans-serif;
-    font-size: 13px;
-    font-weight: 600;
-    text-decoration: none;
-}
-
-.footer-contact-link:hover {
-    color: var(--home-white);
-}
-
-.footer-bottom {
-    display: flex;
-    justify-content: space-between;
-    gap: 15px;
-    padding: 22px 7%;
-    border-top: 1px solid rgba(255, 255, 255, 0.12);
-}
-
-.footer-bottom p {
-    color: rgba(255, 255, 255, 0.6);
-    font-family: 'Inter', sans-serif;
-    font-size: 12px;
-    line-height: 1.7;
-}
-
-.footer-bottom span {
-    color: var(--home-gold);
-    font-weight: 600;
+    background: var(--white-color);
 }
 
 
@@ -1047,10 +884,6 @@
         gap: 35px;
     }
 
-    .footer-main {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 40px;
-    }
 }
 
 
@@ -1166,18 +999,6 @@
 
     .cta-content p {
         font-size: 14px;
-    }
-
-    .footer-main {
-        grid-template-columns: 1fr;
-        gap: 35px;
-        padding: 50px 7%;
-    }
-
-    .footer-bottom {
-        flex-direction: column;
-        padding: 20px 7%;
-        text-align: center;
     }
 
     .hero-actions {
@@ -1399,10 +1220,6 @@
 
     .cta-content h2 {
         font-size: 25px;
-    }
-
-    .footer-brand h2 {
-        font-size: 26px;
     }
 
     .info {
