@@ -241,7 +241,7 @@
 
 .hero-actions .hero-button span,
 .hero-actions .hero-secondary span {
-    color: var(--white-color);
+    color: var(--accent-color);
     font-size: 16px;
 }
 
@@ -253,6 +253,10 @@
 
 .hero-actions .hero-secondary:hover {
     background: var(--primary-color);
+    color: var(--white-color);
+}
+
+.hero-actions .hero-button:hover span {
     color: var(--white-color);
 }
 
